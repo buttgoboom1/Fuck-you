@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/socket.io/*"
+  to = "/socket.io/:splat"
+  status = 200
+  force = false
